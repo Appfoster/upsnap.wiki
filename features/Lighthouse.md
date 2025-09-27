@@ -60,7 +60,7 @@ Automated Lighthouse auditing to track website performance, accessibility, SEO, 
 
 ### Lighthouse Dashboard
 
-1. Navigate to **Site Monitor → Lighthouse**
+1. Navigate to **Upsnap → Lighthouse**
 2. View current and historical scores
 3. Review detailed audit results
 4. Compare performance trends

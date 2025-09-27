@@ -1,4 +1,4 @@
-# Site Monitor Wiki
+# Upsnap Wiki
 
 Welcome to the Upsnap plugin documentation!
 
@@ -53,4 +53,4 @@ Upsnap is a comprehensive monitoring plugin for Craft CMS that provides real-tim
 
 ---
 
-**Need help?** Check out our [Troubleshooting](Troubleshooting.md) section or [create an issue](https://github.com/Appfoster/site-monitor/issues).
+**Need help?** Check out our [Troubleshooting](Troubleshooting.md) section or [create an issue](https://github.com/Appfoster/upsnap/issues).

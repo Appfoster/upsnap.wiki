@@ -35,7 +35,7 @@ Comprehensive link checking to maintain site integrity and user experience by id
     'check_interval' => 3600,     // Check every hour
     'max_redirects' => 5,         // Maximum redirect chain length
     'timeout' => 30,              // Request timeout in seconds
-    'user_agent' => 'Site Monitor/1.0',
+    'user_agent' => 'Upsnap/1.0',
     'check_external' => true,     // Check external links
     'exclude_patterns' => [       // URL patterns to exclude
         '/admin/*',
@@ -56,7 +56,7 @@ Comprehensive link checking to maintain site integrity and user experience by id
 
 ### Link Checker Dashboard
 
-1. Navigate to **Site Monitor → Broken Links**
+1. Navigate to **Upsnap → Broken Links**
 2. View broken link reports
 3. Filter by link type and status
 4. Export link reports

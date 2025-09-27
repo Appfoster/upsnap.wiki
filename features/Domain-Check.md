@@ -54,7 +54,7 @@ Comprehensive domain monitoring including registration status, DNS records, WHOI
 
 ### Domain Dashboard
 
-1. Navigate to **Site Monitor → Domain Check**
+1. Navigate to **Upsnap → Domain Check**
 2. View domain expiration and DNS status
 3. Review WHOIS information updates
 4. Monitor DNS propagation

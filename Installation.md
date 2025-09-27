@@ -1,10 +1,17 @@
 # Installation
 
-This guide will help you install and set up the Site Monitor plugin for Craft CMS.
+This guide will help you ins```env
+# Upsnap API Configuration
+UPSNAP_API_URL=https://eagle-eye.appfoster.site
+UPSNAP_API_TOKEN=your-api-token-here
+
+# Site to Monitor
+UPSNAP_URL=https://your-site.com
+``` set up the Upsnap plugin for Craft CMS.
 
 ## Requirements
 
-Before installing Site Monitor, ensure your system meets these requirements:
+Before installing Upsnap, ensure your system meets these requirements:
 
 - **Craft CMS**: 5.0.0 or later
 - **PHP**: 8.2 or later
@@ -19,20 +26,20 @@ Before installing Site Monitor, ensure your system meets these requirements:
 2. Run the following command:
 
 ```bash
-composer require appfoster/site-monitor
+composer require appfoster/upsnap
 ```
 
 3. In the Craft Control Panel, navigate to **Settings → Plugins**
-4. Locate **Site Monitor** in the plugin list
+4. Locate **Upsnap** in the plugin list
 5. Click **Install** to activate the plugin
 
 ### Method 2: Manual Installation
 
-1. Download the plugin archive from the [GitHub releases page](https://github.com/Appfoster/site-monitor/releases)
+1. Download the plugin archive from the [GitHub releases page](https://github.com/Appfoster/upsnap/releases)
 2. Extract the archive to your `craft/plugins/` directory
-3. Rename the extracted folder to `site-monitor`
+3. Rename the extracted folder to `upsnap`
 4. In the Craft Control Panel, go to **Settings → Plugins**
-5. Find **Site Monitor** and click **Install**
+5. Find **Upsnap** and click **Install**
 
 ## Post-Installation Setup
 
@@ -43,7 +50,7 @@ After installation, complete these setup steps:
 Add the following variables to your `.env` file:
 
 ```env
-# Site Monitor API Configuration
+# Upsnap API Configuration
 SITE_MONITOR_API_URL=https://eagle-eye.appfoster.site
 SITE_MONITOR_API_TOKEN=your-api-token-here
 
@@ -53,7 +60,7 @@ SITE_MONITOR_URL=https://your-site.com
 
 ### 2. Plugin Configuration
 
-1. Go to **Settings → Plugins → Site Monitor** in the Control Panel
+1. Go to **Settings → Plugins → Upsnap** in the Control Panel
 2. Configure basic settings:
    - Enable/disable monitoring
    - Set monitoring intervals
@@ -61,7 +68,7 @@ SITE_MONITOR_URL=https://your-site.com
 
 ### 3. Verify Installation
 
-1. Navigate to **Site Monitor** in the main navigation
+1. Navigate to **Upsnap** in the main navigation
 2. You should see the monitoring dashboard
 3. Try running a test check to ensure everything is working
 
@@ -92,5 +99,5 @@ Once installed, you can:
 
 If you encounter issues during installation:
 - Check the [Troubleshooting](Troubleshooting.md) guide
-- [Create an issue](https://github.com/Appfoster/site-monitor/issues) on GitHub
+- [Create an issue](https://github.com/Appfoster/upsnap/issues) on GitHub
 - Contact support at support@appfoster.com

@@ -1,13 +1,13 @@
 # Usage Guide
 
-Learn how to use the Site Monitor plugin to monitor your Craft CMS site's health and performance.
+Learn how to use the Upsnap plugin to monitor your Craft CMS site's health and performance.
 
 ## Getting Started
 
 ### Accessing the Plugin
 
 1. Log into your Craft Control Panel
-2. Look for **Site Monitor** in the main navigation menu
+2. Look for **Upsnap** in the main navigation menu
 3. Click to access the monitoring dashboard
 
 ### Navigation Overview
@@ -60,7 +60,7 @@ Monitor your site's availability and response times from multiple locations.
 
 ### Using Reachability
 
-1. Go to **Site Monitor → Reachability**
+1. Go to **Upsnap → Reachability**
 2. View current status and response time
 3. Check monitoring location information
 4. Review historical uptime data
@@ -87,7 +87,7 @@ Monitor SSL/TLS certificate validity and security.
 
 ### Using Security Certificates
 
-1. Navigate to **Site Monitor → Security Certificates**
+1. Navigate to **Upsnap → Security Certificates**
 2. Review certificate details
 3. Check expiry dates
 4. Monitor certificate chain
@@ -114,7 +114,7 @@ Scan your site for broken internal and external links.
 
 ### Using Broken Links
 
-1. Go to **Site Monitor → Broken Links**
+1. Go to **Upsnap → Broken Links**
 2. Click **Refresh** to start scanning
 3. Wait for the scan to complete
 4. Review broken links table
@@ -140,7 +140,7 @@ View Google Lighthouse performance metrics and scores.
 
 ### Using Lighthouse
 
-1. Navigate to **Site Monitor → Lighthouse**
+1. Navigate to **Upsnap → Lighthouse**
 2. Select device type (Desktop/Mobile)
 3. Click **Refresh** to run analysis
 4. Review performance scores and metrics
@@ -167,7 +167,7 @@ Monitor domain registration and DNS configuration.
 
 ### Using Domain Check
 
-1. Go to **Site Monitor → Domain Check**
+1. Go to **Upsnap → Domain Check**
 2. Review domain registration details
 3. Check DNS configuration
 4. Monitor expiry dates
@@ -194,7 +194,7 @@ Detect HTTP resources loaded on HTTPS pages.
 
 ### Using Mixed Content
 
-1. Navigate to **Site Monitor → Mixed Content**
+1. Navigate to **Upsnap → Mixed Content**
 2. Click **Refresh** to scan for issues
 3. Review any mixed content warnings
 4. Fix identified resources
@@ -232,7 +232,7 @@ Use the plugin's API for custom integrations:
 
 ```php
 // Example: Get monitoring data
-$data = SiteMonitor::$plugin->apiService->post('healthcheck', [
+$data = Upsnap::$plugin->apiService->post('healthcheck', [
     'url' => 'https://your-site.com',
     'checks' => ['reachability', 'broken_links']
 ]);
@@ -283,4 +283,4 @@ $data = SiteMonitor::$plugin->apiService->post('healthcheck', [
 - [Troubleshooting Guide](Troubleshooting.md)
 - [API Documentation](api/API-Reference.md)
 - [FAQ](FAQ.md)
-- [GitHub Issues](https://github.com/Appfoster/site-monitor/issues)
+- [GitHub Issues](https://github.com/Appfoster/upsnap/issues)

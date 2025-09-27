@@ -50,7 +50,7 @@ Ensure your site's SSL certificates are valid and properly configured with compr
 
 ### Certificate Dashboard
 
-1. Navigate to **Site Monitor → Security Certificates**
+1. Navigate to **Upsnap → Security Certificates**
 2. View certificate details and expiry information
 3. Check certificate chain status
 4. Review security recommendations

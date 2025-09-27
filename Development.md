@@ -1,13 +1,13 @@
 # Development
 
-This guide covers development aspects of the Site Monitor plugin.
+This guide covers development aspects of the Upsnap plugin.
 
 ## Project Structure
 
 ```
-site-monitor/
+upsnap/
 ├── src/
-│   ├── SiteMonitor.php          # Main plugin class
+│   ├── Upsnap.php          # Main plugin class
 │   ├── Constants.php            # Plugin constants
 │   ├── assetbundles/            # Frontend assets
 │   │   └── monitor/
@@ -46,7 +46,7 @@ site-monitor/
 
 ## Architecture
 
-### Plugin Class (SiteMonitor.php)
+### Plugin Class (Upsnap.php)
 
 The main plugin class handles:
 
@@ -97,8 +97,8 @@ Frontend assets are organized by feature:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Appfoster/site-monitor.git
-   cd site-monitor
+   git clone https://github.com/Appfoster/upsnap.git
+   cd upsnap
    ```
 
 2. Install dependencies:
@@ -163,11 +163,11 @@ Follow these standards:
 ```php
 <?php
 
-namespace appfoster\sitemonitor\controllers;
+namespace appfoster\upsnap\controllers;
 
 use Craft;
 use craft\web\Controller;
-use appfoster\sitemonitor\SiteMonitor;
+use appfoster\upsnap\Upsnap;
 
 /**
  * Example controller with proper documentation
@@ -220,19 +220,19 @@ class NewFeatureController extends BaseController
 {
     public function actionIndex(): Response
     {
-        $data = SiteMonitor::$plugin->apiService->post('healthcheck', [
-            'url' => SiteMonitor::$healthCheckUrl,
+        $data = Upsnap::$plugin->apiService->post('healthcheck', [
+            'url' => Upsnap::$healthCheckUrl,
             'checks' => [Constants::CHECK_NEW_FEATURE],
         ]);
 
-        return $this->renderTemplate('site-monitor/new-feature/_index', [
+        return $this->renderTemplate('upsnap/new-feature/_index', [
             'data' => $data,
         ]);
     }
 }
 
-// 3. Add route in SiteMonitor.php
-'site-monitor/new-feature' => 'site-monitor/new-feature/index',
+// 3. Add route in Upsnap.php
+'upsnap/new-feature' => 'upsnap/new-feature/index',
 ```
 
 ## Asset Development
@@ -264,16 +264,16 @@ Create tests in `tests/` directory:
 ```php
 <?php
 
-namespace appfoster\sitemonitor\tests;
+namespace appfoster\upsnap\tests;
 
 use Codeception\Test\Unit;
-use appfoster\sitemonitor\SiteMonitor;
+use appfoster\upsnap\Upsnap;
 
-class SiteMonitorTest extends Unit
+class UpsnapTest extends Unit
 {
     public function testPluginInstance()
     {
-        $this->assertInstanceOf(SiteMonitor::class, SiteMonitor::$plugin);
+        $this->assertInstanceOf(Upsnap::class, Upsnap::$plugin);
     }
 }
 ```

@@ -1,6 +1,6 @@
 # Support
 
-Get help with the Site Monitor plugin through various support channels and resources.
+Get help with the Upsnap plugin through various support channels and resources.
 
 ## Documentation
 
@@ -28,8 +28,8 @@ Get help with the Site Monitor plugin through various support channels and resou
 
 ### GitHub Community
 
-- **Issues**: [GitHub Issues](https://github.com/Appfoster/site-monitor/issues) - Bug reports and feature requests
-- **Discussions**: [GitHub Discussions](https://github.com/Appfoster/site-monitor/discussions) - General discussions
+- **Issues**: [GitHub Issues](https://github.com/Appfoster/upsnap/issues) - Bug reports and feature requests
+- **Discussions**: [GitHub Discussions](https://github.com/Appfoster/upsnap/discussions) - General discussions
 - **Pull Requests**: Contribute code improvements
 
 ## Professional Support
@@ -74,7 +74,7 @@ Get help with the Site Monitor plugin through various support channels and resou
 
 #### GitHub Issues
 
-1. Go to [GitHub Issues](https://github.com/Appfoster/site-monitor/issues)
+1. Go to [GitHub Issues](https://github.com/Appfoster/upsnap/issues)
 2. Click **New Issue**
 3. Choose the appropriate template:
    - Bug Report
@@ -149,7 +149,7 @@ Any other context or screenshots
 Check the current status of our services:
 
 - **API Status**: [Status Page](https://status.appfoster.com)
-- **Plugin Status**: [GitHub Status](https://github.com/Appfoster/site-monitor/status)
+- **Plugin Status**: [GitHub Status](https://github.com/Appfoster/upsnap/status)
 - **Craft CMS Status**: [Craft Status](https://craftcms.com/support/status)
 
 ### Maintenance Windows
@@ -219,7 +219,7 @@ For security-related issues:
 
 Submit feature requests through:
 
-1. [GitHub Issues](https://github.com/Appfoster/site-monitor/issues) with "enhancement" label
+1. [GitHub Issues](https://github.com/Appfoster/upsnap/issues) with "enhancement" label
 2. [Feature Request Form](https://feedback.appfoster.com)
 3. Email suggestions to feedback@appfoster.com
 

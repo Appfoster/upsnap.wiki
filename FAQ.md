@@ -1,12 +1,12 @@
 # Frequently Asked Questions
 
-Common questions and answers about the Site Monitor plugin.
+Common questions and answers about the Upsnap plugin.
 
 ## General Questions
 
-### What is Site Monitor?
+### What is Upsnap?
 
-Site Monitor is a comprehensive monitoring plugin for Craft CMS that provides real-time insights into your website's health, performance, and security. It monitors uptime, SSL certificates, broken links, performance scores, and more.
+Upsnap is a comprehensive monitoring plugin for Craft CMS that provides real-time insights into your website's health, performance, and security. It monitors uptime, SSL certificates, broken links, performance scores, and more.
 
 ### What monitoring services does it provide?
 
@@ -19,7 +19,7 @@ Site Monitor is a comprehensive monitoring plugin for Craft CMS that provides re
 
 ### Is it compatible with Craft 5?
 
-Yes, Site Monitor is fully compatible with Craft CMS 5.0 and later versions.
+Yes, Upsnap is fully compatible with Craft CMS 5.0 and later versions.
 
 ## Installation & Setup
 
@@ -27,12 +27,12 @@ Yes, Site Monitor is fully compatible with Craft CMS 5.0 and later versions.
 
 **Via Composer (Recommended):**
 ```bash
-composer require appfoster/site-monitor
+composer require appfoster/upsnap
 ```
 
 **Manual Installation:**
 1. Download from GitHub releases
-2. Extract to `craft/plugins/site-monitor/`
+2. Extract to `craft/plugins/upsnap/`
 3. Install via Control Panel
 
 ### What are the system requirements?
@@ -47,7 +47,7 @@ composer require appfoster/site-monitor
 Yes, you need an API token from the monitoring service. Configure it in your `.env` file:
 
 ```env
-SITE_MONITOR_API_TOKEN=your-api-token-here
+UPSNAP_API_TOKEN=your-api-token-here
 ```
 
 ## Configuration
@@ -55,16 +55,16 @@ SITE_MONITOR_API_TOKEN=your-api-token-here
 ### How do I configure the plugin?
 
 1. Add environment variables to `.env`
-2. Go to **Settings → Plugins → Site Monitor**
+2. Go to **Settings → Plugins → Upsnap**
 3. Configure monitoring settings
 4. Set up notification preferences
 
 ### What environment variables are required?
 
 ```env
-SITE_MONITOR_API_URL=https://eagle-eye.appfoster.site
-SITE_MONITOR_API_TOKEN=your-token-here
-SITE_MONITOR_URL=https://your-site.com
+UPSNAP_API_URL=https://eagle-eye.appfoster.site
+UPSNAP_API_TOKEN=your-token-here
+UPSNAP_URL=https://your-site.com
 ```
 
 ### Can I monitor multiple sites?
@@ -87,7 +87,7 @@ Yes, configure notification emails in the plugin settings to receive alerts abou
 
 ### How do I view historical data?
 
-Go to **Site Monitor → Reachability → History** to view uptime and performance history.
+Go to **Upsnap → Reachability → History** to view uptime and performance history.
 
 ## Monitoring Features
 
@@ -209,7 +209,7 @@ Yes! See the [Development](Development.md) guide for contribution guidelines.
 
 ### How do I report bugs?
 
-Create an issue on [GitHub](https://github.com/Appfoster/site-monitor/issues) with detailed information.
+- [GitHub](https://github.com/Appfoster/upsnap/issues) with detailed information.
 
 ### Are there API endpoints for developers?
 
@@ -250,7 +250,7 @@ When seeking support, include:
 ### How do I update the plugin?
 
 ```bash
-composer update appfoster/site-monitor
+composer update appfoster/upsnap
 ```
 
 ### Are updates automatic?
@@ -264,7 +264,7 @@ See the [Changelog](Changelog.md) for detailed release notes.
 ### How do I rollback an update?
 
 ```bash
-composer require appfoster/site-monitor:version-number
+composer require appfoster/upsnap:version-number
 ```
 
 ## Legal & Compliance
@@ -287,4 +287,4 @@ Monitoring data retention depends on your plan. Contact support for specific ret
 
 ---
 
-**Still have questions?** Check our [Troubleshooting](Troubleshooting.md) guide or [create an issue](https://github.com/Appfoster/site-monitor/issues).
+**Still have questions?** Check our [Troubleshooting](Troubleshooting.md) guide or [create an issue](https://github.com/Appfoster/upsnap/issues).

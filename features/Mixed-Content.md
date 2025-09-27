@@ -60,7 +60,7 @@ Identify HTTP resources loaded on HTTPS pages that can compromise site security 
 
 ### Mixed Content Dashboard
 
-1. Navigate to **Site Monitor → Mixed Content**
+1. Navigate to **Upsnap → Mixed Content**
 2. View mixed content violations by risk level
 3. Review affected pages and resources
 4. Track resolution progress

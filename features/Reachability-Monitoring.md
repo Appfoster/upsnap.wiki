@@ -53,7 +53,7 @@ The Reachability monitoring feature provides comprehensive uptime monitoring for
 
 ### Control Panel Access
 
-1. Navigate to **Site Monitor → Reachability**
+1. Navigate to **Upsnap → Reachability**
 2. View current status and response times
 3. Check monitoring location results
 4. Review historical uptime data
@@ -196,7 +196,7 @@ Enable debug logging for detailed monitoring data:
 'slack' => [
     'webhook_url' => 'https://hooks.slack.com/...',
     'channel' => '#monitoring',
-    'username' => 'Site Monitor',
+    'username' => 'Upsnap',
     'icon' => ':warning:'
 ]
 ```

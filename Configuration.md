@@ -1,6 +1,6 @@
 # Configuration
 
-This guide covers all configuration options available in the Site Monitor plugin.
+This guide covers all configuration options available in the Upsnap plugin.
 
 ## Environment Variables
 
@@ -9,10 +9,6 @@ Configure these variables in your `.env` file for optimal plugin operation.
 ### Required Variables
 
 ```env
-# Site Monitor API Configuration
-SITE_MONITOR_API_URL=https://eagle-eye.appfoster.site
-SITE_MONITOR_API_TOKEN=your-api-token-here
-
 # Primary site to monitor
 SITE_MONITOR_URL=https://your-site.com
 ```
@@ -29,7 +25,7 @@ SITE_MONITOR_DEBUG=false
 
 ## Plugin Settings
 
-Access plugin settings through the Craft Control Panel at **Settings → Plugins → Site Monitor**.
+Access plugin settings through the Craft Control Panel at **Settings → Plugins → Upsnap**.
 
 ### General Settings
 

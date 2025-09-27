@@ -1,6 +1,6 @@
 # Troubleshooting
 
-This guide helps you resolve common issues with the Site Monitor plugin.
+This guide helps you resolve common issues with the Upsnap plugin.
 
 ## Common Issues
 
