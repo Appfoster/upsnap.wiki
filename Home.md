@@ -1,10 +1,10 @@
 # Site Monitor Wiki
 
-Welcome to the Site Monitor plugin documentation!
+Welcome to the Upsnap plugin documentation!
 
 ## Overview
 
-Site Monitor is a comprehensive monitoring plugin for Craft CMS that provides real-time insights into your website's health, performance, and security.
+Upsnap is a comprehensive monitoring plugin for Craft CMS that provides real-time insights into your website's health, performance, and security.
 
 ## Quick Start
 
